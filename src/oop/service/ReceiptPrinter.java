@@ -1,7 +1,7 @@
-package service;
+package oop.service;
 
-import model.Order;
-import model.OrderItem;
+import oop.model.Order;
+import oop.model.OrderItem;
 
 public class ReceiptPrinter {
 

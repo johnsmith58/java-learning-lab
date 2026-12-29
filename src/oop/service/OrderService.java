@@ -1,8 +1,7 @@
-package service;
+package oop.service;
 
-import model.Order;
-import model.Product;
-import payment.PaymentGateway;
+import oop.model.Order;
+import oop.payment.PaymentGateway;
 
 import java.util.Objects;
 

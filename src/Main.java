@@ -1,14 +1,12 @@
-import model.Customer;
-import model.Order;
-import model.Product;
-import payment.CashPayment;
-import payment.PaymentGateway;
-import service.OrderService;
-import service.ReceiptPrinter;
+import oop.model.Customer;
+import oop.model.Order;
+import oop.model.Product;
+import oop.payment.CashPayment;
+import oop.payment.PaymentGateway;
+import oop.service.OrderService;
+import oop.service.ReceiptPrinter;
 
 import java.math.BigDecimal;
-import java.util.ArrayList;
-import java.util.List;
 
 public class Main {
     public static void main(String[] args)

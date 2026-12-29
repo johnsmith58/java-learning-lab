@@ -1,4 +1,4 @@
-package model;
+package oop.model;
 
 import java.math.BigDecimal;
 

@@ -1,4 +1,4 @@
-package oop.model;
+package com.shop.product.model;
 
 import java.math.BigDecimal;
 import java.util.Objects;

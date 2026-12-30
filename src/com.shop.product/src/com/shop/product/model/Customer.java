@@ -1,11 +1,4 @@
-package oop.model;
-
-import oop.payment.CashPayment;
-import oop.payment.PaymentGateway;
-import oop.service.OrderService;
-import oop.service.ReceiptPrinter;
-
-import java.math.BigDecimal;
+package com.shop.product.model;
 
 public class Customer {
 

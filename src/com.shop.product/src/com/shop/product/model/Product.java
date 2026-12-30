@@ -1,4 +1,4 @@
-package oop.model;
+package com.shop.product.model;
 
 import java.math.BigDecimal;
 
@@ -38,4 +38,10 @@ public class Product {
     public BigDecimal getPrice() {
         return price;
     }
+
+    @Override
+    public String toString() {
+        return name + " | " + price;
+    }
+
 }

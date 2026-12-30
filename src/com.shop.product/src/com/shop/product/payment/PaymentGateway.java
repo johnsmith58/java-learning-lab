@@ -1,4 +1,4 @@
-package oop.payment;
+package com.shop.product.payment;
 
 import java.math.BigDecimal;
 
